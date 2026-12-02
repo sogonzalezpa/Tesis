@@ -2,7 +2,7 @@
 
 ## Evidencia verificada
 
-Se inspeccionó el CSV `export_0612e1e5-cb25-4102-b755-7e9eb1c63cb7_2026-12-02T195516.712402859.csv` y se comparó por EID con `corpus_consolidado_cochraine.csv`.
+Se inspeccionó el CSV `00.csv` y se comparó por EID con `corpus_consolidado_cochraine.csv`.
 
 | Indicador | Resultado |
 |---|---:|
