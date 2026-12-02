@@ -1,6 +1,6 @@
 # Índice de CSV — 2026-12-02
 
-Se excluyeron los primeros seis archivos del inventario por solicitud de la usuaria. Los diez restantes se organizaron en un ZIP local, conservando los bytes originales y asignando nombres descendentes (10.csv a 01.csv) en el orden previo de carga. Los nombres no representan números de iteración. Los CSV todavía no se han transferido a GitHub.
+Se excluyeron los primeros seis archivos del inventario por solicitud de la usuaria. Los diez restantes se organizaron en un ZIP local, conservando los bytes originales y asignando nombres descendentes (10.csv a 01.csv) en el orden previo de carga. Los nombres no representan números de iteración. Los CSV todavía no se han transferido a GitHub. Se añadió la búsqueda integradora final al paquete local como `00.csv`, manteniendo los nombres anteriores.
 
 | Nombre nuevo | Archivo original | Registros |
 |---|---|---:|
@@ -14,3 +14,8 @@ Se excluyeron los primeros seis archivos del inventario por solicitud de la usua
 | 03.csv | export_81858d7c-cca0-4d25-b3c1-a9394e321452_2026-12-02T192752.035904183.csv | 1666 |
 | 02.csv | export_f3b42df0-dced-4863-baad-356e535103b4_2026-12-02T193121.369053955.csv | 2002 |
 | 01.csv | export_fa6481fe-1342-43ed-a414-92bfc7d61f3b_2026-12-02T193425.068912852.csv | 2159 |
+| 00.csv | export_0612e1e5-cb25-4102-b755-7e9eb1c63cb7_2026-12-02T195516.712402859.csv | 2436 |
+
+## Cierre de refinamiento
+
+Consulta integradora final: 2.436 EID únicos, 2.339 compartidos con el corpus consolidado, 97 nuevos, 0 perdidos. Jaccard 96,0181%; incremento de volumen 4,1471%. Ver [iteracion-final.md](iteracion-final.md). El paquete local actualizado contiene 11 CSV. Pendiente: transferencia de archivos CSV a GitHub, evaluación científica de pertinencia y cobertura independiente.
