@@ -7,6 +7,10 @@
 
 To systematically review and critically synthesize evidence on the social and organizational implications of generative and agentic artificial intelligence, identifying conceptual distinctions, contexts of use, transformations in human agency and work, governance arrangements, documented outcomes, and research gaps.
 
+## Main research question
+
+**How does the literature characterize the relationship between generative and agentic AI and human agency, and what evidence supports its social and organizational implications?**
+
 ## Scope and unit of analysis
 
 The unit of analysis is the relationship between generative or agentic AI systems and identifiable social or organizational practices, including the distribution of agency, decision-making authority, responsibility, and human participation.
@@ -62,4 +66,4 @@ Synthesize RQ1–RQ4 to identify conceptual ambiguities, underexamined groups or
 
 This document uses the supplied research-questions.md as a structural model only. Its substantive questions are newly proposed for the independent generative and agentic AI article described in ../checklist.md and ../cronograma.md. It does not reuse the IJMPB project-management questions or assume a validated corpus.
 
-The existing research-aims-and-scope.md in this directory currently describes a different public-sector analytics project-management topic. It requires reconciliation with the RES article before the protocol and formal screening are approved. This document does not modify that file. The proposed focus on human agency and responsibility also requires author approval and verification of originality and editorial fit.
+The revised [research aims and scope](research-aims-and-scope.md) shares the focus of these questions. Originality, feasibility, and final protocol approval remain pending. The questions do not assume an inevitable progression from generative to agentic AI or a loss of human agency.
