@@ -1,19 +1,32 @@
-# Aims and Scope
+# Research Aims and Scope
 
-This systematic literature review positions itself at the intersection of project management, data science, and public administration, seeking to bridge academic research and management practice through the critical synthesis of evidence on the execution of analytics and data science projects in the public sector.
+**Target journal:** Revista de Estudios Sociales (Universidad de los Andes).
+**Status:** Working research design, subject to originality and feasibility assessment.
 
-The review aims to advance theoretical and methodological understanding of how analytics and data science projects are managed within public-sector organizations, considering their organizational, institutional, regulatory, and societal particularities.
+## Working title
 
-The main aims of this research are:
+Generative and Agentic Artificial Intelligence: A Systematic Literature Review of Human Agency and Social Implications
 
-- To promote the understanding of project management approaches, methodologies, and practices applied to analytics and data science projects in the public sector.
-- To identify and critically analyze how existing methodologies are adapted to public-sector objectives, institutional requirements, and organizational contexts.
-- To examine the role of governance, accountability, stakeholder engagement, ethics, and public value throughout the project lifecycle.
-- To assess the available empirical evidence regarding the implementation, effectiveness, and outcomes of these management approaches.
-- To identify research gaps and establish evidence-based foundations for a conceptual framework that supports the management of analytics and data science projects in public-sector settings.
+## Aims
 
-The review adopts a multidisciplinary approach integrating project management, data science, information systems, public administration, and social sciences.
+This systematic literature review examines the relationship between generative and agentic artificial intelligence and human agency in social and organizational practices. It seeks to synthesize evidence on the redistribution of decision-making authority, autonomy, responsibility, and participation without presupposing that technological autonomy necessarily diminishes human agency.
 
-Its primary focus is on managerial and methodological contributions rather than technical algorithm development or predictive model performance alone.
+The review aims to:
 
-By synthesizing a fragmented body of knowledge, this research seeks to generate actionable insights for researchers, project managers, data science professionals, and public-sector decision-makers, contributing to the advancement of project management theory and practice in data-driven public organizations.
+- Clarify conceptual distinctions and intersections between generative and agentic AI and document contexts of use.
+- Analyze reported changes in human agency, work, decision-making, and organizational relationships.
+- Examine governance, accountability, ethical risks, power relations, and social inequalities.
+- Critically assess empirical evidence, contextual conditions, and limitations concerning social and organizational outcomes.
+- Identify research gaps and develop an integrative conceptual synthesis where evidence permits.
+
+## Scope
+
+The unit of analysis is the relationship between generative or agentic AI and identifiable social or organizational practices. The review is interdisciplinary, drawing on social sciences and relevant technology studies. No sector or geographic restriction is imposed at this stage. Generative and agentic AI are overlapping but distinct analytical categories; neither an inevitable transition nor equivalence with traditional software agents is assumed.
+
+One corpus will be used. Studies must provide substantive social or organizational evidence or analysis; technical benchmarks alone are outside scope. The review distinguishes conceptual proposals, documented implementations, and empirical evaluations. It considers positive, negative, mixed, and null outcomes.
+
+## Expected contribution
+
+A critical synthesis of how AI capabilities, human agency, contextual conditions, governance, and social outcomes relate, with explicit limits on the strength of evidence. Originality and editorial suitability must be assessed rather than assumed. No validated framework or causal effects are claimed in advance.
+
+See [research questions](call-research-question.md), [editorial alignment](call-for-papers.md), [selection criteria](selection-criteria.md), and [draft protocol](research-protocol.md).
