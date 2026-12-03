@@ -1,6 +1,6 @@
 # Checklist maestro — IA generativa y agéntica
 
-**Actualización:** 2026-12-02  
+**Actualización:** 2026-12-03  
 **Revista:** Revista de Estudios Sociales (Uniandes).  
 **Convocatoria prevista:** 2027-04-01 a 2027-04-20 (reconfirmar).  
 **Regla:** investigación independiente; seis RSL aportadas únicamente como modelos de redacción. No reutilizar cadenas, corpus ni preguntas de otros proyectos.
@@ -17,14 +17,14 @@ Marcar una actividad solo cuando exista evidencia verificable. Los hitos complet
 - [ ] Delimitar IA generativa, IA agéntica y su relación sin confundir agentes tradicionales con sistemas agénticos contemporáneos.
 - [ ] Seleccionar y justificar una problemática de ciencias sociales; no imponer un sector.
 - [ ] Definir unidad de análisis, alcance y contribución.
-- [ ] Aprobar aims-and-scope.md.
+- [ ] Aprobar [detalles/research-aims-and-scope.md](detalles/research-aims-and-scope.md).
 
 ## 2. Preguntas y objetivos
-- [ ] Formular título preliminar y pregunta principal.
-- [ ] Formular preguntas secundarias solo si necesarias.
-- [ ] Definir objetivos y alinearlos con preguntas.
+- [x] Formular título preliminar y pregunta principal (borrador documentado).
+- [x] Formular preguntas secundarias (cinco preguntas propuestas, pendientes de aprobación científica).
+- [x] Definir objetivos preliminares y alinearlos con preguntas.
 - [ ] Revisar viabilidad y aprobar con coautor si corresponde.
-**Producto:** research-questions.md.
+**Producto:** [detalles/call-research-question.md](detalles/call-research-question.md).
 
 ## 3. Protocolo
 - [ ] Justificar tipo de revisión y método principal.
@@ -36,7 +36,7 @@ Marcar una actividad solo cuando exista evidencia verificable. Los hitos complet
 - [ ] Definir deduplicación, recuperación, evaluación crítica, extracción y síntesis.
 - [ ] Determinar cómo distinguir evidencia empírica, conceptual y afirmaciones sin validación.
 - [ ] Aprobar y versionar protocolo; registrar enmiendas y considerar registro público.
-**Producto:** protocolo-rsl.md.
+**Producto:** [detalles/research-protocol.md](detalles/research-protocol.md) (borrador 0.1; aprobación pendiente).
 
 ## 4. Identificación
 - [ ] Construir prompt específico y grupos conceptuales desde cero.
@@ -123,3 +123,7 @@ Requisitos recopilados anteriormente, sujetos a confirmación en la política vi
 - [ ] Revisar avance y ajustar cronograma según corpus real.
 
 Fuentes editoriales: https://revistas.uniandes.edu.co/index.php/res/about ; https://revistas.uniandes.edu.co/index.php/res/callforpapers ; https://revistas.uniandes.edu.co/index.php/res/editorial-policy ; https://revistas.uniandes.edu.co/index.php/res/about/submissions ; https://revistas.uniandes.edu.co/index.php/index/guidelines-ai
+
+## Actualización del diseño — 2026-12-03
+
+Se documentó el enfoque de agencia humana y responsabilidad, con alcance interdisciplinario sin sector obligatorio. Consultar [alcance](detalles/research-aims-and-scope.md), [preguntas](detalles/call-research-question.md), [convocatoria](detalles/call-for-papers.md), [criterios](detalles/selection-criteria.md) y [protocolo preliminar](detalles/research-protocol.md). El corpus exploratorio 00.csv (2.436 registros reportados) queda como candidato, pendiente de verificación de procedencia, pertinencia y cobertura; no constituye un corpus formal aprobado. No se han ejecutado ni certificado decisiones de cribado formal. Originalidad, viabilidad y aprobación científica siguen pendientes.
